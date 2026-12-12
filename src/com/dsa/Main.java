@@ -5,6 +5,7 @@ import com.dsa.core.DsaModule;
 import com.dsa.core.InputHelper;
 import com.dsa.core.MenuPrinter;
 import com.dsa.linkedlists.LinkedListModule;
+import com.dsa.stacks.StackModule;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -52,6 +53,7 @@ public class Main {
         // Register topic modules here as each phase is implemented:
         modules.add(new ArrayModule());
         modules.add(new LinkedListModule());
+        modules.add(new StackModule());
         return modules;
     }
 }

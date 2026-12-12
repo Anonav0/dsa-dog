@@ -105,15 +105,15 @@ public final class InputHelper {
     }
 
     /**
-     * Asks the user to choose between Quick Demo mode (1) and Custom Input mode (2).
+     * Displays the Tri-Mode study menu and returns the user's choice.
      *
      * @param sc shared console scanner
-     * @return {@code 1} for Quick Demo or {@code 2} for Custom Input
+     * @return {@code 1} for Quick Demo, {@code 2} for Custom Input,
+     *         {@code 3} for View Code, or {@code 0} for Back
      */
     public static int askMode(Scanner sc) {
-        System.out.println("  [1] Quick Demo");
-        System.out.println("  [2] Custom Input");
-        return readIntInRange(sc, "Choose mode (1-2): ", 1, 2);
+        System.out.println("  [1] Quick Demo  |  [2] Custom Input  |  [3] View Code  |  [0] Back");
+        return readIntInRange(sc, "Choose mode (0-3): ", 0, 3);
     }
 
     /**

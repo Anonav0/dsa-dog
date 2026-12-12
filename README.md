@@ -7,7 +7,8 @@ A lightweight, zero-dependency, menu-driven **Data Structures & Algorithms (DSA)
 - **Zero External Dependencies:** Pure Java Standard Library only.
 - **Registry-Based Menu Engine:** Built around `DsaModule` (`com.dsa.core`) so each topic plugs into `Main` with a single registration line.
 - **Safe Console I/O:** `InputHelper` uses line-based parsing to prevent `Scanner` newline buffer bugs and `InputMismatchException` crashes.
-- **Dual-Mode Execution:** Every topic supports **Quick Demo** (pre-loaded sample data with step-by-step output) and **Custom Input** mode.
+- **Tri-Mode Execution:** Every topic supports **Quick Demo** (pre-loaded sample data with step-by-step output), **Custom Input**, and **View Code** (live source & complexity inspection).
+- **Live Source Code Viewer:** `CodeViewer` reads `.java` files directly from `src/` at runtime with formatted line numbers and method-level extraction.
 - **Complexity Annotations:** Core methods include time and space complexity (`O(...)`) documentation.
 
 ## Project Structure
@@ -21,7 +22,7 @@ src/
         │   ├── DsaModule.java      # Module contract (getName, run)
         │   ├── InputHelper.java    # Safe console input utilities
         │   └── MenuPrinter.java    # ASCII headers and dividers
-        ├── arrays/                 # Topic 1: Arrays (ArrayOps, ArrayModule)
+        ├── arrays/                 # Topic 1: Arrays
         ├── linkedlists/            # Topic 2: Linked Lists
         ├── stacks/                 # Topic 3: Stacks
         ├── queues/                 # Topic 4: Queues & Priority Queues
@@ -45,6 +46,7 @@ src/
 Requires **JDK 17+**.
 
 ### Linux / macOS
+
 ```bash
 mkdir -p bin
 javac --release 17 -d bin $(find src -name "*.java")
@@ -52,6 +54,7 @@ java -cp bin com.dsa.Main
 ```
 
 ### Windows (PowerShell)
+
 ```powershell
 New-Item -ItemType Directory -Force -Path bin | Out-Null
 $files = Get-ChildItem -Path src -Recurse -Filter *.java | ForEach-Object { $_.FullName }
@@ -60,6 +63,7 @@ java -cp bin com.dsa.Main
 ```
 
 ### Windows (CMD)
+
 ```cmd
 if not exist bin mkdir bin
 dir /s /B src\*.java > sources.txt
@@ -71,8 +75,7 @@ java -cp bin com.dsa.Main
 ## Build Roadmap
 
 - [x] **Phase 0:** Core Framework (`Main`, `DsaModule`, `InputHelper`, `MenuPrinter`)
-- [x] **Phase 1A:** Arrays (`ArrayOps`, `ArrayModule`)
-- [ ] **Phase 1B:** Linked Lists
+- [ ] **Phase 1:** Arrays & Linked Lists
 - [ ] **Phase 2:** Stacks, Queues & Priority Queues
 - [ ] **Phase 3:** Searching & Sorting Algorithms
 - [ ] **Phase 4:** Hash Tables, Tries & Disjoint Set

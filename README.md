@@ -29,7 +29,7 @@ src/
         ├── queues/                 # Topic 4: Queues & Priority Queues (Array, LinkedList, Priority, QueueModule)
         ├── hashing/                # Topic 5: Hash Tables (HashFunctions, Chaining, OpenAddressing, HashTableModule)
         ├── trees/                  # Topic 6: Trees (BinaryTree)
-        ├── bst/                    # Topic 7: Binary Search Trees (BinarySearchTree)
+        ├── bst/                    # Topic 7: Binary Search Trees (BST, AVL, RedBlack, BstModule)
         ├── heaps/                  # Topic 8: Heaps
         ├── suffixtree/             # Topic 9: Suffix Trees
         ├── trie/                   # Topic 10: Tries (Trie, TrieModule)
@@ -90,7 +90,8 @@ java -cp bin com.dsa.Main
 - [x] **Phase 4B:** Trie (`Trie`, `TrieModule` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 4C:** Disjoint Set (`DisjointSet`, `DisjointSetModule` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 5A:** Core Binary Tree & Binary Search Tree (`BinaryTree`, `BinarySearchTree` — Tri-Mode + `CodeViewer`)
-- [ ] **Phase 5B–5D:** Balanced BSTs (AVL, Red-Black), Multi-Way & Specialized Trees + Modules
+- [x] **Phase 5B:** AVL Tree, Red-Black Tree & Unified `BstModule` (`AvlTree`, `RedBlackTree`, `BstModule` — Tri-Mode + `CodeViewer`)
+- [ ] **Phase 5C–5D:** Multi-Way & Specialized Trees + `TreeModule`
 - [ ] **Phase 6:** Heaps & Suffix Trees
 - [ ] **Phase 7:** Graphs (Core, Shortest Path, MST, Connectivity, Topo Sort & Flow)
 - [ ] **Phase 8:** Greedy, Backtracking & Dynamic Programming

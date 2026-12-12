@@ -1,6 +1,7 @@
 package com.dsa;
 
 import com.dsa.arrays.ArrayModule;
+import com.dsa.bst.BstModule;
 import com.dsa.core.DsaModule;
 import com.dsa.core.InputHelper;
 import com.dsa.core.MenuPrinter;
@@ -66,6 +67,7 @@ public class Main {
         modules.add(new HashTableModule());
         modules.add(new TrieModule());
         modules.add(new DisjointSetModule());
+        modules.add(new BstModule());
         return modules;
     }
 }

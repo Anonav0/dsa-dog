@@ -76,7 +76,7 @@ java -cp bin com.dsa.Main
 ## Build Roadmap
 
 - [x] **Phase 0:** Core Framework (`Main`, `DsaModule`, `InputHelper`, `MenuPrinter`, `CodeViewer`)
-- [x] **Phase 1A:** Arrays (`ArrayOps`, `ArrayModule`)
+- [x] **Phase 1A:** Arrays (`ArrayOps`, `ArrayModule` — Tri-Mode + `CodeViewer`)
 - [ ] **Phase 1B:** Singly Linked List
 - [ ] **Phase 1C:** Doubly Linked List
 - [ ] **Phase 1D:** Circular Linked List + Unified `LinkedListModule`

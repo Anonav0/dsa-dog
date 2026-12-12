@@ -1,5 +1,6 @@
 package com.dsa.arrays;
 
+import com.dsa.core.CodeViewer;
 import com.dsa.core.DsaModule;
 import com.dsa.core.InputHelper;
 import com.dsa.core.MenuPrinter;
@@ -11,6 +12,8 @@ import java.util.function.IntPredicate;
  * Interactive CLI module for Topic 1: Arrays.
  */
 public class ArrayModule implements DsaModule {
+
+    private static final String OPS_SOURCE = "src/com/dsa/arrays/ArrayOps.java";
 
     @Override
     public String getName() {
@@ -33,35 +36,40 @@ public class ArrayModule implements DsaModule {
             System.out.println("  10. Merge Arrays");
             System.out.println("  11. Reverse Array");
             System.out.println("  12. Rotate Array");
+            System.out.println("  13. View Full ArrayOps.java Source");
             MenuPrinter.printDivider();
             System.out.println("   0. Back to Main Menu");
 
-            int choice = InputHelper.readIntInRange(scanner, "Select an option: ", 0, 12);
+            int choice = InputHelper.readIntInRange(scanner, "Select an option: ", 0, 13);
             if (choice == 0) {
                 return;
             }
 
+            boolean shouldPause = true;
             try {
                 switch (choice) {
                     case 1 -> runFullQuickDemo();
-                    case 2 -> handleCreate(scanner);
-                    case 3 -> handleIterate(scanner);
-                    case 4 -> handleGet(scanner);
-                    case 5 -> handleSearch(scanner);
-                    case 6 -> handleInsert(scanner);
-                    case 7 -> handleDelete(scanner);
-                    case 8 -> handleFilter(scanner);
-                    case 9 -> handleSubArray(scanner);
-                    case 10 -> handleMerge(scanner);
-                    case 11 -> handleReverse(scanner);
-                    case 12 -> handleRotate(scanner);
+                    case 2 -> shouldPause = handleCreate(scanner);
+                    case 3 -> shouldPause = handleIterate(scanner);
+                    case 4 -> shouldPause = handleGet(scanner);
+                    case 5 -> shouldPause = handleSearch(scanner);
+                    case 6 -> shouldPause = handleInsert(scanner);
+                    case 7 -> shouldPause = handleDelete(scanner);
+                    case 8 -> shouldPause = handleFilter(scanner);
+                    case 9 -> shouldPause = handleSubArray(scanner);
+                    case 10 -> shouldPause = handleMerge(scanner);
+                    case 11 -> shouldPause = handleReverse(scanner);
+                    case 12 -> shouldPause = handleRotate(scanner);
+                    case 13 -> CodeViewer.viewFile(OPS_SOURCE);
                     default -> System.out.println("  [!] Unknown option.");
                 }
             } catch (IndexOutOfBoundsException | IllegalArgumentException ex) {
                 System.out.println("  [!] Error: " + ex.getMessage());
             }
 
-            InputHelper.waitForEnter(scanner);
+            if (shouldPause) {
+                InputHelper.waitForEnter(scanner);
+            }
         }
     }
 
@@ -133,14 +141,22 @@ public class ArrayModule implements DsaModule {
         System.out.println("    After  Rotate Right by 2: " + ArrayOps.format(rotRight));
     }
 
-    private void handleCreate(Scanner scanner) {
+    private boolean handleCreate(Scanner scanner) {
         MenuPrinter.printSubHeader("Create Array");
-        if (InputHelper.askMode(scanner) == 1) {
+        int mode = InputHelper.askMode(scanner);
+        if (mode == 0) {
+            return false;
+        }
+        if (mode == 3) {
+            CodeViewer.viewMethod(OPS_SOURCE, "createArray");
+            return true;
+        }
+        if (mode == 1) {
             int[] arr1 = ArrayOps.createArray(3, 6, 9, 12);
             int[] arr2 = ArrayOps.createArray(5, -1);
             System.out.println("  From elements: " + ArrayOps.format(arr1));
             System.out.println("  Size 5, default -1: " + ArrayOps.format(arr2));
-            return;
+            return true;
         }
         System.out.println("  [1] From space-separated elements");
         System.out.println("  [2] From size and default value");
@@ -153,43 +169,79 @@ public class ArrayModule implements DsaModule {
             int defVal = InputHelper.readInt(scanner, "Enter default value: ");
             System.out.println("  Created: " + ArrayOps.format(ArrayOps.createArray(size, defVal)));
         }
+        return true;
     }
 
-    private void handleIterate(Scanner scanner) {
+    private boolean handleIterate(Scanner scanner) {
         MenuPrinter.printSubHeader("Iterate Array");
-        int[] arr = resolveArray(scanner, new int[]{10, 20, 30, 40});
+        int mode = InputHelper.askMode(scanner);
+        if (mode == 0) {
+            return false;
+        }
+        if (mode == 3) {
+            CodeViewer.viewMethod(OPS_SOURCE, "iterate");
+            return true;
+        }
+        int[] arr = mode == 1
+                ? ArrayOps.createArray(10, 20, 30, 40)
+                : InputHelper.readIntArray(scanner, "Enter array: ");
         ArrayOps.iterate(arr);
+        return true;
     }
 
-    private void handleGet(Scanner scanner) {
+    private boolean handleGet(Scanner scanner) {
         MenuPrinter.printSubHeader("Get Element");
         int mode = InputHelper.askMode(scanner);
+        if (mode == 0) {
+            return false;
+        }
+        if (mode == 3) {
+            CodeViewer.viewMethod(OPS_SOURCE, "get");
+            return true;
+        }
         int[] arr = mode == 1 ? new int[]{15, 25, 35, 45} : InputHelper.readIntArray(scanner, "Enter array: ");
         int index = mode == 1 ? 2 : InputHelper.readInt(scanner, "Enter index: ");
         System.out.println("  Array: " + ArrayOps.format(arr));
         System.out.println("  Element at index " + index + " = " + ArrayOps.get(arr, index));
+        return true;
     }
 
-    private void handleSearch(Scanner scanner) {
+    private boolean handleSearch(Scanner scanner) {
         MenuPrinter.printSubHeader("Linear Search");
         int mode = InputHelper.askMode(scanner);
+        if (mode == 0) {
+            return false;
+        }
+        if (mode == 3) {
+            CodeViewer.viewMethod(OPS_SOURCE, "linearSearch");
+            return true;
+        }
         int[] arr = mode == 1 ? new int[]{12, 45, 7, 89, 23} : InputHelper.readIntArray(scanner, "Enter array: ");
         int target = mode == 1 ? 89 : InputHelper.readInt(scanner, "Enter target value: ");
         int idx = ArrayOps.linearSearch(arr, target);
         System.out.println("  Array: " + ArrayOps.format(arr));
         System.out.println(idx >= 0 ? "  Found " + target + " at index " + idx : "  " + target + " not found (-1).");
+        return true;
     }
 
-    private void handleInsert(Scanner scanner) {
+    private boolean handleInsert(Scanner scanner) {
         MenuPrinter.printSubHeader("Insert Element(s)");
         int mode = InputHelper.askMode(scanner);
+        if (mode == 0) {
+            return false;
+        }
+        if (mode == 3) {
+            CodeViewer.viewMethod(OPS_SOURCE, "insertAt");
+            CodeViewer.viewMethod(OPS_SOURCE, "insertMultipleAt");
+            return true;
+        }
         if (mode == 1) {
             int[] arr = {10, 20, 40, 50};
             System.out.println("  Original: " + ArrayOps.format(arr));
             System.out.println("  insertAt(2, 30): " + ArrayOps.format(ArrayOps.insertAt(arr, 2, 30)));
             System.out.println("  insertMultipleAt(2, [25, 30, 35]): "
                     + ArrayOps.format(ArrayOps.insertMultipleAt(arr, 2, new int[]{25, 30, 35})));
-            return;
+            return true;
         }
         int[] arr = InputHelper.readIntArray(scanner, "Enter base array: ");
         System.out.println("  [1] Insert single element");
@@ -203,18 +255,27 @@ public class ArrayModule implements DsaModule {
             int[] vals = InputHelper.readIntArray(scanner, "Enter values to insert: ");
             System.out.println("  Result: " + ArrayOps.format(ArrayOps.insertMultipleAt(arr, index, vals)));
         }
+        return true;
     }
 
-    private void handleDelete(Scanner scanner) {
+    private boolean handleDelete(Scanner scanner) {
         MenuPrinter.printSubHeader("Delete Element(s)");
         int mode = InputHelper.askMode(scanner);
+        if (mode == 0) {
+            return false;
+        }
+        if (mode == 3) {
+            CodeViewer.viewMethod(OPS_SOURCE, "deleteAt");
+            CodeViewer.viewMethod(OPS_SOURCE, "deleteByValue");
+            return true;
+        }
         if (mode == 1) {
             int[] arr = {10, 20, 30, 20, 40};
             System.out.println("  Original: " + ArrayOps.format(arr));
             System.out.println("  deleteAt(2): " + ArrayOps.format(ArrayOps.deleteAt(arr, 2)));
             System.out.println("  deleteByValue(20) [all occurrences]: "
                     + ArrayOps.format(ArrayOps.deleteByValue(arr, 20)));
-            return;
+            return true;
         }
         int[] arr = InputHelper.readIntArray(scanner, "Enter array: ");
         System.out.println("  [1] Delete by index");
@@ -227,17 +288,25 @@ public class ArrayModule implements DsaModule {
             int value = InputHelper.readInt(scanner, "Enter value to delete: ");
             System.out.println("  Result: " + ArrayOps.format(ArrayOps.deleteByValue(arr, value)));
         }
+        return true;
     }
 
-    private void handleFilter(Scanner scanner) {
+    private boolean handleFilter(Scanner scanner) {
         MenuPrinter.printSubHeader("Filter Array");
         int mode = InputHelper.askMode(scanner);
+        if (mode == 0) {
+            return false;
+        }
+        if (mode == 3) {
+            CodeViewer.viewMethod(OPS_SOURCE, "filter");
+            return true;
+        }
         int[] arr = mode == 1 ? new int[]{3, 8, 12, 5, 19, 24} : InputHelper.readIntArray(scanner, "Enter array: ");
         if (mode == 1) {
             System.out.println("  Original: " + ArrayOps.format(arr));
             System.out.println("  Even numbers: " + ArrayOps.format(ArrayOps.filter(arr, n -> n % 2 == 0)));
             System.out.println("  Greater than 10: " + ArrayOps.format(ArrayOps.filter(arr, n -> n > 10)));
-            return;
+            return true;
         }
         System.out.println("  [1] Even numbers");
         System.out.println("  [2] Odd numbers");
@@ -253,22 +322,39 @@ public class ArrayModule implements DsaModule {
             pred = n -> n > threshold;
         }
         System.out.println("  Filtered: " + ArrayOps.format(ArrayOps.filter(arr, pred)));
+        return true;
     }
 
-    private void handleSubArray(Scanner scanner) {
+    private boolean handleSubArray(Scanner scanner) {
         MenuPrinter.printSubHeader("Fetch Sub-Array [start, end)");
         int mode = InputHelper.askMode(scanner);
+        if (mode == 0) {
+            return false;
+        }
+        if (mode == 3) {
+            CodeViewer.viewMethod(OPS_SOURCE, "subArray");
+            return true;
+        }
         int[] arr = mode == 1 ? new int[]{10, 20, 30, 40, 50, 60} : InputHelper.readIntArray(scanner, "Enter array: ");
         int start = mode == 1 ? 1 : InputHelper.readInt(scanner, "Enter startIndex (inclusive): ");
         int end = mode == 1 ? 4 : InputHelper.readInt(scanner, "Enter endIndex (exclusive): ");
         System.out.println("  Original: " + ArrayOps.format(arr));
         System.out.println("  Sub-Array [" + start + ", " + end + "): "
                 + ArrayOps.format(ArrayOps.subArray(arr, start, end)));
+        return true;
     }
 
-    private void handleMerge(Scanner scanner) {
+    private boolean handleMerge(Scanner scanner) {
         MenuPrinter.printSubHeader("Merge Arrays");
         int mode = InputHelper.askMode(scanner);
+        if (mode == 0) {
+            return false;
+        }
+        if (mode == 3) {
+            CodeViewer.viewMethod(OPS_SOURCE, "merge");
+            CodeViewer.viewMethod(OPS_SOURCE, "mergeSorted");
+            return true;
+        }
         int[] arr1 = mode == 1 ? new int[]{1, 4, 7} : InputHelper.readIntArray(scanner, "Enter first array: ");
         int[] arr2 = mode == 1 ? new int[]{2, 5, 8} : InputHelper.readIntArray(scanner, "Enter second array: ");
         if (mode == 1) {
@@ -276,26 +362,46 @@ public class ArrayModule implements DsaModule {
             System.out.println("  Array 2: " + ArrayOps.format(arr2));
             System.out.println("  Concatenated: " + ArrayOps.format(ArrayOps.merge(arr1, arr2)));
             System.out.println("  Sorted Merge: " + ArrayOps.format(ArrayOps.mergeSorted(arr1, arr2)));
-            return;
+            return true;
         }
         System.out.println("  [1] Concatenate");
         System.out.println("  [2] Two-pointer sorted merge (assumes both arrays are sorted)");
         int sub = InputHelper.readIntInRange(scanner, "Choose merge type (1-2): ", 1, 2);
         int[] merged = sub == 1 ? ArrayOps.merge(arr1, arr2) : ArrayOps.mergeSorted(arr1, arr2);
         System.out.println("  Merged: " + ArrayOps.format(merged));
+        return true;
     }
 
-    private void handleReverse(Scanner scanner) {
+    private boolean handleReverse(Scanner scanner) {
         MenuPrinter.printSubHeader("Reverse Array (In-Place)");
-        int[] arr = resolveArray(scanner, new int[]{1, 2, 3, 4, 5});
+        int mode = InputHelper.askMode(scanner);
+        if (mode == 0) {
+            return false;
+        }
+        if (mode == 3) {
+            CodeViewer.viewMethod(OPS_SOURCE, "reverse");
+            return true;
+        }
+        int[] arr = mode == 1
+                ? ArrayOps.createArray(1, 2, 3, 4, 5)
+                : InputHelper.readIntArray(scanner, "Enter array: ");
         System.out.println("  Before: " + ArrayOps.format(arr));
         ArrayOps.reverse(arr);
         System.out.println("  After : " + ArrayOps.format(arr));
+        return true;
     }
 
-    private void handleRotate(Scanner scanner) {
+    private boolean handleRotate(Scanner scanner) {
         MenuPrinter.printSubHeader("Rotate Array (3-Step Reversal)");
         int mode = InputHelper.askMode(scanner);
+        if (mode == 0) {
+            return false;
+        }
+        if (mode == 3) {
+            CodeViewer.viewMethod(OPS_SOURCE, "rotateLeft");
+            CodeViewer.viewMethod(OPS_SOURCE, "rotateRight");
+            return true;
+        }
         int[] arr = mode == 1 ? new int[]{1, 2, 3, 4, 5, 6} : InputHelper.readIntArray(scanner, "Enter array: ");
         if (mode == 1) {
             int[] leftCopy = ArrayOps.createArray(arr);
@@ -305,7 +411,7 @@ public class ArrayModule implements DsaModule {
             System.out.println("  Original       : " + ArrayOps.format(arr));
             System.out.println("  Rotate Left  2 : " + ArrayOps.format(leftCopy));
             System.out.println("  Rotate Right 2 : " + ArrayOps.format(rightCopy));
-            return;
+            return true;
         }
         System.out.println("  [1] Rotate Left");
         System.out.println("  [2] Rotate Right");
@@ -318,12 +424,6 @@ public class ArrayModule implements DsaModule {
             ArrayOps.rotateRight(arr, k);
         }
         System.out.println("  After : " + ArrayOps.format(arr));
-    }
-
-    private int[] resolveArray(Scanner scanner, int[] demoDefault) {
-        if (InputHelper.askMode(scanner) == 1) {
-            return ArrayOps.createArray(demoDefault);
-        }
-        return InputHelper.readIntArray(scanner, "Enter array: ");
+        return true;
     }
 }

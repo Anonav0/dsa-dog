@@ -27,7 +27,7 @@ src/
         ├── linkedlists/            # Topic 2: Linked Lists (Singly, Doubly, Circular, LinkedListModule)
         ├── stacks/                 # Topic 3: Stacks (ArrayStack, LinkedListStack, StackModule)
         ├── queues/                 # Topic 4: Queues & Priority Queues (Array, LinkedList, Priority, QueueModule)
-        ├── hashing/                # Topic 5: Hash Tables
+        ├── hashing/                # Topic 5: Hash Tables (HashFunctions, Chaining, OpenAddressing, HashTableModule)
         ├── trees/                  # Topic 6: Trees
         ├── bst/                    # Topic 7: Binary Search Trees
         ├── heaps/                  # Topic 8: Heaps
@@ -86,7 +86,8 @@ java -cp bin com.dsa.Main
 - [x] **Phase 3A:** Searching Algorithms (`SearchAlgorithms`, `SearchingModule` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 3B:** Core & Classical Advanced Sorts (`CoreSorts`, `AdvancedSorts` — 15 algorithms)
 - [x] **Phase 3C:** Specialized Sorts & Unified `SortingModule` (`SpecializedSorts`, `SortingModule` — 27 algorithms + Benchmark + `CodeViewer`)
-- [ ] **Phase 4:** Hash Tables, Tries & Disjoint Set
+- [x] **Phase 4A:** Hash Tables (`HashFunctions`, `ChainingHashTable`, `OpenAddressingHashTable`, `HashTableModule` — Tri-Mode + `CodeViewer`)
+- [ ] **Phase 4B:** Tries & Disjoint Set
 - [ ] **Phase 5:** Trees & Binary Search Trees
 - [ ] **Phase 6:** Heaps & Suffix Trees
 - [ ] **Phase 7:** Graphs (Core, Shortest Path, MST, Connectivity, Topo Sort & Flow)

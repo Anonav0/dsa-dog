@@ -24,7 +24,7 @@ src/
         │   ├── MenuPrinter.java    # ASCII headers and dividers
         │   └── CodeViewer.java     # Live source code & method viewer
         ├── arrays/                 # Topic 1: Arrays (ArrayOps, ArrayModule)
-        ├── linkedlists/            # Topic 2: Linked Lists (SinglyLinkedList)
+        ├── linkedlists/            # Topic 2: Linked Lists (SinglyLinkedList, DoublyLinkedList)
         ├── stacks/                 # Topic 3: Stacks
         ├── queues/                 # Topic 4: Queues & Priority Queues
         ├── hashing/                # Topic 5: Hash Tables
@@ -78,7 +78,7 @@ java -cp bin com.dsa.Main
 - [x] **Phase 0:** Core Framework (`Main`, `DsaModule`, `InputHelper`, `MenuPrinter`, `CodeViewer`)
 - [x] **Phase 1A:** Arrays (`ArrayOps`, `ArrayModule` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 1B:** Singly Linked List (`SinglyLinkedList` — Tri-Mode + `CodeViewer`)
-- [ ] **Phase 1C:** Doubly Linked List
+- [x] **Phase 1C:** Doubly Linked List (`DoublyLinkedList` — Tri-Mode + `CodeViewer`)
 - [ ] **Phase 1D:** Circular Linked List + Unified `LinkedListModule`
 - [ ] **Phase 2:** Stacks, Queues & Priority Queues
 - [ ] **Phase 3:** Searching & Sorting Algorithms

@@ -10,6 +10,7 @@ import com.dsa.queues.QueueModule;
 import com.dsa.searching.SearchingModule;
 import com.dsa.sorting.SortingModule;
 import com.dsa.stacks.StackModule;
+import com.dsa.trie.TrieModule;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -62,6 +63,7 @@ public class Main {
         modules.add(new SearchingModule());
         modules.add(new SortingModule());
         modules.add(new HashTableModule());
+        modules.add(new TrieModule());
         return modules;
     }
 }

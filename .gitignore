@@ -1,1 +1,65 @@
+# Project docs
+# Project docs
 .docs
+
+# Compiled Java artifacts & build directories
+bin/
+out/
+build/
+target/
+*.class
+*.jar
+*.war
+*.ear
+sources.txt
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# IDEs & Editors
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Compiled Java artifacts & build directories
+bin/
+out/
+build/
+target/
+*.class
+*.jar
+*.war
+*.ear
+sources.txt
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# IDEs & Editors
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini

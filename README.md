@@ -1,0 +1,81 @@
+# Modular Java DSA CLI Suite
+
+A lightweight, zero-dependency, menu-driven **Data Structures & Algorithms (DSA)** console application written in **Java (JDK 17+)**. All core data structures and algorithms across 17 categories are implemented from scratch without external libraries or `java.util` collection shortcuts.
+
+## Features
+
+- **Zero External Dependencies:** Pure Java Standard Library only.
+- **Registry-Based Menu Engine:** Built around `DsaModule` (`com.dsa.core`) so each topic plugs into `Main` with a single registration line.
+- **Safe Console I/O:** `InputHelper` uses line-based parsing to prevent `Scanner` newline buffer bugs and `InputMismatchException` crashes.
+- **Dual-Mode Execution:** Every topic supports **Quick Demo** (pre-loaded sample data with step-by-step output) and **Custom Input** mode.
+- **Complexity Annotations:** Core methods include time and space complexity (`O(...)`) documentation.
+
+## Project Structure
+
+```text
+src/
+└── com/
+    └── dsa/
+        ├── Main.java               # Entry point & dynamic module registry
+        ├── core/
+        │   ├── DsaModule.java      # Module contract (getName, run)
+        │   ├── InputHelper.java    # Safe console input utilities
+        │   └── MenuPrinter.java    # ASCII headers and dividers
+        ├── arrays/                 # Topic 1: Arrays
+        ├── linkedlists/            # Topic 2: Linked Lists
+        ├── stacks/                 # Topic 3: Stacks
+        ├── queues/                 # Topic 4: Queues & Priority Queues
+        ├── hashing/                # Topic 5: Hash Tables
+        ├── trees/                  # Topic 6: Trees
+        ├── bst/                    # Topic 7: Binary Search Trees
+        ├── heaps/                  # Topic 8: Heaps
+        ├── suffixtree/             # Topic 9: Suffix Trees
+        ├── trie/                   # Topic 10: Tries
+        ├── disjointset/            # Topic 11: Disjoint Set (Union-Find)
+        ├── graphs/                 # Topic 12: Graphs
+        ├── searching/              # Topic 13: Searching Algorithms
+        ├── sorting/                # Topic 14: Sorting Algorithms
+        ├── greedy/                 # Topic 15: Greedy Algorithms
+        ├── backtracking/           # Topic 16: Backtracking Algorithms
+        └── dp/                     # Topic 17: Dynamic Programming
+```
+
+## Build & Run
+
+Requires **JDK 17+**.
+
+### Linux / macOS
+```bash
+mkdir -p bin
+javac --release 17 -d bin $(find src -name "*.java")
+java -cp bin com.dsa.Main
+```
+
+### Windows (PowerShell)
+```powershell
+New-Item -ItemType Directory -Force -Path bin | Out-Null
+$files = Get-ChildItem -Path src -Recurse -Filter *.java | ForEach-Object { $_.FullName }
+javac --release 17 -d bin $files
+java -cp bin com.dsa.Main
+```
+
+### Windows (CMD)
+```cmd
+if not exist bin mkdir bin
+dir /s /B src\*.java > sources.txt
+javac --release 17 -d bin @sources.txt
+del sources.txt
+java -cp bin com.dsa.Main
+```
+
+## Build Roadmap
+
+- [x] **Phase 0:** Core Framework (`Main`, `DsaModule`, `InputHelper`, `MenuPrinter`)
+- [ ] **Phase 1:** Arrays & Linked Lists
+- [ ] **Phase 2:** Stacks, Queues & Priority Queues
+- [ ] **Phase 3:** Searching & Sorting Algorithms
+- [ ] **Phase 4:** Hash Tables, Tries & Disjoint Set
+- [ ] **Phase 5:** Trees & Binary Search Trees
+- [ ] **Phase 6:** Heaps & Suffix Trees
+- [ ] **Phase 7:** Graphs (Core, Shortest Path, MST, Connectivity, Topo Sort & Flow)
+- [ ] **Phase 8:** Greedy, Backtracking & Dynamic Programming

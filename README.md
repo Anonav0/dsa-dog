@@ -35,7 +35,7 @@ src/
         ├── trie/                   # Topic 10: Tries
         ├── disjointset/            # Topic 11: Disjoint Set (Union-Find)
         ├── graphs/                 # Topic 12: Graphs
-        ├── searching/              # Topic 13: Searching Algorithms
+        ├── searching/              # Topic 13: Searching Algorithms (SearchAlgorithms, SearchingModule)
         ├── sorting/                # Topic 14: Sorting Algorithms
         ├── greedy/                 # Topic 15: Greedy Algorithms
         ├── backtracking/           # Topic 16: Backtracking Algorithms
@@ -83,7 +83,8 @@ java -cp bin com.dsa.Main
 - [x] **Phase 2A:** Stacks (`ArrayStack`, `LinkedListStack`, `StackModule` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 2B:** Standard Queues (`ArrayQueue`, `LinkedListQueue` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 2C:** Priority Queue + Unified `QueueModule` (`CustomPriorityQueue`, `QueueModule` — Tri-Mode + `CodeViewer`)
-- [ ] **Phase 3:** Searching & Sorting Algorithms
+- [x] **Phase 3A:** Searching Algorithms (`SearchAlgorithms`, `SearchingModule` — Tri-Mode + `CodeViewer`)
+- [ ] **Phase 3B:** Sorting Algorithms
 - [ ] **Phase 4:** Hash Tables, Tries & Disjoint Set
 - [ ] **Phase 5:** Trees & Binary Search Trees
 - [ ] **Phase 6:** Heaps & Suffix Trees

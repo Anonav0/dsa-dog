@@ -7,7 +7,8 @@ A lightweight, zero-dependency, menu-driven **Data Structures & Algorithms (DSA)
 - **Zero External Dependencies:** Pure Java Standard Library only.
 - **Registry-Based Menu Engine:** Built around `DsaModule` (`com.dsa.core`) so each topic plugs into `Main` with a single registration line.
 - **Safe Console I/O:** `InputHelper` uses line-based parsing to prevent `Scanner` newline buffer bugs and `InputMismatchException` crashes.
-- **Dual-Mode Execution:** Every topic supports **Quick Demo** (pre-loaded sample data with step-by-step output) and **Custom Input** mode.
+- **Tri-Mode Execution:** Every topic supports **Quick Demo** (pre-loaded sample data with step-by-step output), **Custom Input**, and **View Code** (live source & complexity inspection).
+- **Live Source Code Viewer:** `CodeViewer` reads `.java` files directly from `src/` at runtime with formatted line numbers and method-level extraction.
 - **Complexity Annotations:** Core methods include time and space complexity (`O(...)`) documentation.
 
 ## Project Structure
@@ -20,7 +21,8 @@ src/
         ├── core/
         │   ├── DsaModule.java      # Module contract (getName, run)
         │   ├── InputHelper.java    # Safe console input utilities
-        │   └── MenuPrinter.java    # ASCII headers and dividers
+        │   ├── MenuPrinter.java    # ASCII headers and dividers
+        │   └── CodeViewer.java     # Live source code & method viewer
         ├── arrays/                 # Topic 1: Arrays
         ├── linkedlists/            # Topic 2: Linked Lists
         ├── stacks/                 # Topic 3: Stacks
@@ -70,8 +72,11 @@ java -cp bin com.dsa.Main
 
 ## Build Roadmap
 
-- [x] **Phase 0:** Core Framework (`Main`, `DsaModule`, `InputHelper`, `MenuPrinter`)
-- [ ] **Phase 1:** Arrays & Linked Lists
+- [x] **Phase 0:** Core Framework (`Main`, `DsaModule`, `InputHelper`, `MenuPrinter`, `CodeViewer`)
+- [ ] **Phase 1A:** Arrays
+- [ ] **Phase 1B:** Singly Linked List
+- [ ] **Phase 1C:** Doubly Linked List
+- [ ] **Phase 1D:** Circular Linked List + Unified `LinkedListModule`
 - [ ] **Phase 2:** Stacks, Queues & Priority Queues
 - [ ] **Phase 3:** Searching & Sorting Algorithms
 - [ ] **Phase 4:** Hash Tables, Tries & Disjoint Set

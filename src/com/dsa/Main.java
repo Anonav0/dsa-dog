@@ -12,6 +12,7 @@ import com.dsa.queues.QueueModule;
 import com.dsa.searching.SearchingModule;
 import com.dsa.sorting.SortingModule;
 import com.dsa.stacks.StackModule;
+import com.dsa.trees.TreeModule;
 import com.dsa.trie.TrieModule;
 
 import java.util.ArrayList;
@@ -68,6 +69,7 @@ public class Main {
         modules.add(new TrieModule());
         modules.add(new DisjointSetModule());
         modules.add(new BstModule());
+        modules.add(new TreeModule());
         return modules;
     }
 }

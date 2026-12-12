@@ -28,7 +28,7 @@ src/
         ├── stacks/                 # Topic 3: Stacks (ArrayStack, LinkedListStack, StackModule)
         ├── queues/                 # Topic 4: Queues & Priority Queues (Array, LinkedList, Priority, QueueModule)
         ├── hashing/                # Topic 5: Hash Tables (HashFunctions, Chaining, OpenAddressing, HashTableModule)
-        ├── trees/                  # Topic 6: Trees (BinaryTree, NaryTree, BTree, BPlusTree)
+        ├── trees/                  # Topic 6: Trees (Binary, N-ary, TST, B/B+, Cartesian, Splay, KD, TreeModule)
         ├── bst/                    # Topic 7: Binary Search Trees (BST, AVL, RedBlack, BstModule)
         ├── heaps/                  # Topic 8: Heaps
         ├── suffixtree/             # Topic 9: Suffix Trees
@@ -92,7 +92,7 @@ java -cp bin com.dsa.Main
 - [x] **Phase 5A:** Core Binary Tree & Binary Search Tree (`BinaryTree`, `BinarySearchTree` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 5B:** AVL Tree, Red-Black Tree & Unified `BstModule` (`AvlTree`, `RedBlackTree`, `BstModule` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 5C:** Multi-Way Trees (`NaryTree`, `BTree`, `BPlusTree` — Tri-Mode + `CodeViewer`)
-- [ ] **Phase 5D:** Specialized Trees (`TernarySearchTree`, `CartesianTree`, `SplayTree`, `KdTree`) + `TreeModule`
+- [x] **Phase 5D:** Specialized Trees & Unified `TreeModule` (`TernarySearchTree`, `CartesianTree`, `SplayTree`, `KdTree`, `TreeModule` — Tri-Mode + `CodeViewer`)
 - [ ] **Phase 6:** Heaps & Suffix Trees
 - [ ] **Phase 7:** Graphs (Core, Shortest Path, MST, Connectivity, Topo Sort & Flow)
 - [ ] **Phase 8:** Greedy, Backtracking & Dynamic Programming

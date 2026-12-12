@@ -36,7 +36,7 @@ src/
         ├── disjointset/            # Topic 11: Disjoint Set (Union-Find)
         ├── graphs/                 # Topic 12: Graphs
         ├── searching/              # Topic 13: Searching Algorithms (SearchAlgorithms, SearchingModule)
-        ├── sorting/                # Topic 14: Sorting Algorithms (CoreSorts, AdvancedSorts)
+        ├── sorting/                # Topic 14: Sorting Algorithms (Core, Advanced, Specialized, SortingModule)
         ├── greedy/                 # Topic 15: Greedy Algorithms
         ├── backtracking/           # Topic 16: Backtracking Algorithms
         └── dp/                     # Topic 17: Dynamic Programming
@@ -85,7 +85,7 @@ java -cp bin com.dsa.Main
 - [x] **Phase 2C:** Priority Queue + Unified `QueueModule` (`CustomPriorityQueue`, `QueueModule` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 3A:** Searching Algorithms (`SearchAlgorithms`, `SearchingModule` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 3B:** Core & Classical Advanced Sorts (`CoreSorts`, `AdvancedSorts` — 15 algorithms)
-- [ ] **Phase 3C:** Specialized Sorts & Unified `SortingModule`
+- [x] **Phase 3C:** Specialized Sorts & Unified `SortingModule` (`SpecializedSorts`, `SortingModule` — 27 algorithms + Benchmark + `CodeViewer`)
 - [ ] **Phase 4:** Hash Tables, Tries & Disjoint Set
 - [ ] **Phase 5:** Trees & Binary Search Trees
 - [ ] **Phase 6:** Heaps & Suffix Trees

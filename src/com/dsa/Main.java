@@ -7,6 +7,7 @@ import com.dsa.core.MenuPrinter;
 import com.dsa.linkedlists.LinkedListModule;
 import com.dsa.queues.QueueModule;
 import com.dsa.searching.SearchingModule;
+import com.dsa.sorting.SortingModule;
 import com.dsa.stacks.StackModule;
 
 import java.util.ArrayList;
@@ -58,6 +59,7 @@ public class Main {
         modules.add(new StackModule());
         modules.add(new QueueModule());
         modules.add(new SearchingModule());
+        modules.add(new SortingModule());
         return modules;
     }
 }

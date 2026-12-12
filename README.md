@@ -26,7 +26,7 @@ src/
         ├── arrays/                 # Topic 1: Arrays (ArrayOps, ArrayModule)
         ├── linkedlists/            # Topic 2: Linked Lists (Singly, Doubly, Circular, LinkedListModule)
         ├── stacks/                 # Topic 3: Stacks (ArrayStack, LinkedListStack, StackModule)
-        ├── queues/                 # Topic 4: Queues & Priority Queues
+        ├── queues/                 # Topic 4: Queues & Priority Queues (ArrayQueue, LinkedListQueue)
         ├── hashing/                # Topic 5: Hash Tables
         ├── trees/                  # Topic 6: Trees
         ├── bst/                    # Topic 7: Binary Search Trees
@@ -81,7 +81,8 @@ java -cp bin com.dsa.Main
 - [x] **Phase 1C:** Doubly Linked List (`DoublyLinkedList` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 1D:** Circular Linked List + Unified `LinkedListModule` (`CircularLinkedList`, `LinkedListModule` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 2A:** Stacks (`ArrayStack`, `LinkedListStack`, `StackModule` — Tri-Mode + `CodeViewer`)
-- [ ] **Phase 2B:** Queues & Priority Queues
+- [x] **Phase 2B:** Standard Queues (`ArrayQueue`, `LinkedListQueue` — Tri-Mode + `CodeViewer`)
+- [ ] **Phase 2C:** Priority Queue + Unified `QueueModule`
 - [ ] **Phase 3:** Searching & Sorting Algorithms
 - [ ] **Phase 4:** Hash Tables, Tries & Disjoint Set
 - [ ] **Phase 5:** Trees & Binary Search Trees

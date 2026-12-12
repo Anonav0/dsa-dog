@@ -4,6 +4,7 @@ import com.dsa.arrays.ArrayModule;
 import com.dsa.core.DsaModule;
 import com.dsa.core.InputHelper;
 import com.dsa.core.MenuPrinter;
+import com.dsa.disjointset.DisjointSetModule;
 import com.dsa.hashing.HashTableModule;
 import com.dsa.linkedlists.LinkedListModule;
 import com.dsa.queues.QueueModule;
@@ -64,6 +65,7 @@ public class Main {
         modules.add(new SortingModule());
         modules.add(new HashTableModule());
         modules.add(new TrieModule());
+        modules.add(new DisjointSetModule());
         return modules;
     }
 }

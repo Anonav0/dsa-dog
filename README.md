@@ -33,7 +33,7 @@ src/
         ├── heaps/                  # Topic 8: Heaps
         ├── suffixtree/             # Topic 9: Suffix Trees
         ├── trie/                   # Topic 10: Tries (Trie, TrieModule)
-        ├── disjointset/            # Topic 11: Disjoint Set (Union-Find)
+        ├── disjointset/            # Topic 11: Disjoint Set (DisjointSet, DisjointSetModule)
         ├── graphs/                 # Topic 12: Graphs
         ├── searching/              # Topic 13: Searching Algorithms (SearchAlgorithms, SearchingModule)
         ├── sorting/                # Topic 14: Sorting Algorithms (Core, Advanced, Specialized, SortingModule)
@@ -88,7 +88,7 @@ java -cp bin com.dsa.Main
 - [x] **Phase 3C:** Specialized Sorts & Unified `SortingModule` (`SpecializedSorts`, `SortingModule` — 27 algorithms + Benchmark + `CodeViewer`)
 - [x] **Phase 4A:** Hash Tables (`HashFunctions`, `ChainingHashTable`, `OpenAddressingHashTable`, `HashTableModule` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 4B:** Trie (`Trie`, `TrieModule` — Tri-Mode + `CodeViewer`)
-- [ ] **Phase 4C:** Disjoint Set (Union-Find)
+- [x] **Phase 4C:** Disjoint Set (`DisjointSet`, `DisjointSetModule` — Tri-Mode + `CodeViewer`)
 - [ ] **Phase 5:** Trees & Binary Search Trees
 - [ ] **Phase 6:** Heaps & Suffix Trees
 - [ ] **Phase 7:** Graphs (Core, Shortest Path, MST, Connectivity, Topo Sort & Flow)

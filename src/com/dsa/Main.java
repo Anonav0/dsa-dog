@@ -1,5 +1,6 @@
 package com.dsa;
 
+import com.dsa.arrays.ArrayModule;
 import com.dsa.core.DsaModule;
 import com.dsa.core.InputHelper;
 import com.dsa.core.MenuPrinter;
@@ -48,7 +49,7 @@ public class Main {
     private static List<DsaModule> registerModules() {
         List<DsaModule> modules = new ArrayList<>();
         // Register topic modules here as each phase is implemented:
-        // modules.add(new ArrayModule());
+        modules.add(new ArrayModule());
         return modules;
     }
 }

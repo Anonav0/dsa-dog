@@ -21,7 +21,7 @@ src/
         │   ├── DsaModule.java      # Module contract (getName, run)
         │   ├── InputHelper.java    # Safe console input utilities
         │   └── MenuPrinter.java    # ASCII headers and dividers
-        ├── arrays/                 # Topic 1: Arrays
+        ├── arrays/                 # Topic 1: Arrays (ArrayOps, ArrayModule)
         ├── linkedlists/            # Topic 2: Linked Lists
         ├── stacks/                 # Topic 3: Stacks
         ├── queues/                 # Topic 4: Queues & Priority Queues
@@ -71,7 +71,8 @@ java -cp bin com.dsa.Main
 ## Build Roadmap
 
 - [x] **Phase 0:** Core Framework (`Main`, `DsaModule`, `InputHelper`, `MenuPrinter`)
-- [ ] **Phase 1:** Arrays & Linked Lists
+- [x] **Phase 1A:** Arrays (`ArrayOps`, `ArrayModule`)
+- [ ] **Phase 1B:** Linked Lists
 - [ ] **Phase 2:** Stacks, Queues & Priority Queues
 - [ ] **Phase 3:** Searching & Sorting Algorithms
 - [ ] **Phase 4:** Hash Tables, Tries & Disjoint Set

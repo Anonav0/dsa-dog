@@ -7,6 +7,7 @@ import com.dsa.core.DsaModule;
 import com.dsa.core.InputHelper;
 import com.dsa.core.MenuPrinter;
 import com.dsa.disjointset.DisjointSetModule;
+import com.dsa.dp.DynamicProgrammingModule;
 import com.dsa.graphs.GraphModule;
 import com.dsa.greedy.GreedyModule;
 import com.dsa.hashing.HashTableModule;
@@ -80,6 +81,7 @@ public class Main {
         modules.add(new GraphModule());
         modules.add(new GreedyModule());
         modules.add(new BacktrackingModule());
+        modules.add(new DynamicProgrammingModule());
         return modules;
     }
 }

@@ -37,7 +37,7 @@ src/
         ├── graphs/                 # Topic 12: Graphs (Complete 8-file suite + GraphModule)
         ├── searching/              # Topic 13: Searching Algorithms (SearchAlgorithms, SearchingModule)
         ├── sorting/                # Topic 14: Sorting Algorithms (Core, Advanced, Specialized, SortingModule)
-        ├── greedy/                 # Topic 15: Greedy Algorithms
+        ├── greedy/                 # Topic 15: Greedy Algorithms (GreedyAlgorithms, GreedyModule)
         ├── backtracking/           # Topic 16: Backtracking Algorithms
         └── dp/                     # Topic 17: Dynamic Programming
 ```
@@ -100,4 +100,5 @@ java -cp bin com.dsa.Main
 - [x] **Phase 7B:** Shortest Path & MST (`ShortestPathAlgorithms`, `MstAlgorithms` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 7C:** Connectivity, Paths, Cycles & Topo Sort (`GraphConnectivity`, `CycleAndTopoSort` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 7D:** Network Flow & Unified `GraphModule` (`FlowNetworkAlgorithms`, `GraphModule` — Tri-Mode + `CodeViewer`)
-- [ ] **Phase 8:** Greedy, Backtracking & Dynamic Programming
+- [x] **Phase 8A:** Greedy Algorithms (`GreedyAlgorithms`, `GreedyModule` — 10 algorithms, Tri-Mode + `CodeViewer`)
+- [ ] **Phase 8B–8C:** Backtracking & Dynamic Programming

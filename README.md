@@ -31,7 +31,7 @@ src/
         ├── trees/                  # Topic 6: Trees (Binary, N-ary, TST, B/B+, Cartesian, Splay, KD, TreeModule)
         ├── bst/                    # Topic 7: Binary Search Trees (BST, AVL, RedBlack, BstModule)
         ├── heaps/                  # Topic 8: Heaps (BinaryHeap, FibonacciHeap, HeapModule)
-        ├── suffixtree/             # Topic 9: Suffix Trees
+        ├── suffixtree/             # Topic 9: Suffix Trees (SuffixTree, SuffixTreeModule)
         ├── trie/                   # Topic 10: Tries (Trie, TrieModule)
         ├── disjointset/            # Topic 11: Disjoint Set (DisjointSet, DisjointSetModule)
         ├── graphs/                 # Topic 12: Graphs
@@ -95,6 +95,6 @@ java -cp bin com.dsa.Main
 - [x] **Phase 5D:** Specialized Trees & Unified `TreeModule` (`TernarySearchTree`, `CartesianTree`, `SplayTree`, `KdTree`, `TreeModule` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 6A:** Binary Heap — Min & Max (`BinaryHeap` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 6B:** Fibonacci Heap & Unified `HeapModule` (`FibonacciHeap`, `HeapModule` — Tri-Mode + `CodeViewer`)
-- [ ] **Phase 6C:** Suffix Tree + `SuffixTreeModule`
+- [x] **Phase 6C:** Suffix Tree & `SuffixTreeModule` (`SuffixTree` Ukkonen's + 7 ops — Tri-Mode + `CodeViewer`)
 - [ ] **Phase 7:** Graphs (Core, Shortest Path, MST, Connectivity, Topo Sort & Flow)
 - [ ] **Phase 8:** Greedy, Backtracking & Dynamic Programming

@@ -13,6 +13,7 @@ import com.dsa.queues.QueueModule;
 import com.dsa.searching.SearchingModule;
 import com.dsa.sorting.SortingModule;
 import com.dsa.stacks.StackModule;
+import com.dsa.suffixtree.SuffixTreeModule;
 import com.dsa.trees.TreeModule;
 import com.dsa.trie.TrieModule;
 
@@ -72,6 +73,7 @@ public class Main {
         modules.add(new BstModule());
         modules.add(new TreeModule());
         modules.add(new HeapModule());
+        modules.add(new SuffixTreeModule());
         return modules;
     }
 }

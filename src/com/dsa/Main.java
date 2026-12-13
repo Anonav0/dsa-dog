@@ -7,6 +7,7 @@ import com.dsa.core.InputHelper;
 import com.dsa.core.MenuPrinter;
 import com.dsa.disjointset.DisjointSetModule;
 import com.dsa.hashing.HashTableModule;
+import com.dsa.heaps.HeapModule;
 import com.dsa.linkedlists.LinkedListModule;
 import com.dsa.queues.QueueModule;
 import com.dsa.searching.SearchingModule;
@@ -70,6 +71,7 @@ public class Main {
         modules.add(new DisjointSetModule());
         modules.add(new BstModule());
         modules.add(new TreeModule());
+        modules.add(new HeapModule());
         return modules;
     }
 }

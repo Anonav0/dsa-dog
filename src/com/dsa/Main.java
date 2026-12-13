@@ -1,6 +1,7 @@
 package com.dsa;
 
 import com.dsa.arrays.ArrayModule;
+import com.dsa.backtracking.BacktrackingModule;
 import com.dsa.bst.BstModule;
 import com.dsa.core.DsaModule;
 import com.dsa.core.InputHelper;
@@ -78,6 +79,7 @@ public class Main {
         modules.add(new SuffixTreeModule());
         modules.add(new GraphModule());
         modules.add(new GreedyModule());
+        modules.add(new BacktrackingModule());
         return modules;
     }
 }

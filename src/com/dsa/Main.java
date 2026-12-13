@@ -6,6 +6,7 @@ import com.dsa.core.DsaModule;
 import com.dsa.core.InputHelper;
 import com.dsa.core.MenuPrinter;
 import com.dsa.disjointset.DisjointSetModule;
+import com.dsa.graphs.GraphModule;
 import com.dsa.hashing.HashTableModule;
 import com.dsa.heaps.HeapModule;
 import com.dsa.linkedlists.LinkedListModule;
@@ -74,6 +75,7 @@ public class Main {
         modules.add(new TreeModule());
         modules.add(new HeapModule());
         modules.add(new SuffixTreeModule());
+        modules.add(new GraphModule());
         return modules;
     }
 }

@@ -34,7 +34,7 @@ src/
         ├── suffixtree/             # Topic 9: Suffix Trees (SuffixTree, SuffixTreeModule)
         ├── trie/                   # Topic 10: Tries (Trie, TrieModule)
         ├── disjointset/            # Topic 11: Disjoint Set (DisjointSet, DisjointSetModule)
-        ├── graphs/                 # Topic 12: Graphs (Matrix, List, Traversals, SP, MST, Connectivity, Topo)
+        ├── graphs/                 # Topic 12: Graphs (Complete 8-file suite + GraphModule)
         ├── searching/              # Topic 13: Searching Algorithms (SearchAlgorithms, SearchingModule)
         ├── sorting/                # Topic 14: Sorting Algorithms (Core, Advanced, Specialized, SortingModule)
         ├── greedy/                 # Topic 15: Greedy Algorithms
@@ -99,5 +99,5 @@ java -cp bin com.dsa.Main
 - [x] **Phase 7A:** Graph Representations & Traversals (`AdjacencyMatrixGraph`, `AdjacencyListGraph`, `GraphTraversals` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 7B:** Shortest Path & MST (`ShortestPathAlgorithms`, `MstAlgorithms` — Tri-Mode + `CodeViewer`)
 - [x] **Phase 7C:** Connectivity, Paths, Cycles & Topo Sort (`GraphConnectivity`, `CycleAndTopoSort` — Tri-Mode + `CodeViewer`)
-- [ ] **Phase 7D:** Network Flow + Unified `GraphModule`
+- [x] **Phase 7D:** Network Flow & Unified `GraphModule` (`FlowNetworkAlgorithms`, `GraphModule` — Tri-Mode + `CodeViewer`)
 - [ ] **Phase 8:** Greedy, Backtracking & Dynamic Programming
